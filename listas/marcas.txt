@@ -1,0 +1,577 @@
+# Marcas, empresas y productos (con preferencia por lo conocido en España)
+# Supermercados y tiendas
+Mercadona
+Hacendado
+Carrefour
+Lidl
+Aldi
+Dia
+Alcampo
+Eroski
+Hipercor
+El Corte Inglés | Corte Inglés
+Consum
+Ahorramas
+Gadis
+Froiz
+Bonpreu
+Caprabo
+Zara
+Bershka
+Pull and Bear | Pull
+Stradivarius
+Massimo Dutti | Massimo
+Oysho
+Lefties
+Mango
+Desigual
+Primark
+Inditex
+Springfield
+Cortefiel
+Women'secret
+Tous
+Loewe
+Camper
+Pikolinos
+Munich
+Joma
+Kelme
+Nike
+Adidas
+Puma
+Reebok
+Converse
+Vans
+Decathlon
+Quechua
+Ikea
+Leroy Merlin | Leroy
+Bricomart
+MediaMarkt
+Worten
+Fnac
+PcComponentes
+Toys R Us
+Imaginarium
+Druni
+Primor
+Sephora
+Natura
+Tiger
+Flying Tiger
+Amazon
+AliExpress
+Shein
+Temu
+Wallapop
+Vinted
+Milanuncios
+Idealista
+Fotocasa
+Infojobs
+# Coches y motos
+Seat
+Cupra
+Pegaso
+Renault
+Peugeot
+Citroën
+Fiat
+Ford
+Opel
+Volkswagen
+Audi
+BMW
+Mercedes
+Mercedes-Benz
+Ferrari
+Lamborghini
+Porsche
+Maserati
+Toyota
+Honda
+Nissan
+Mazda
+Kia
+Hyundai
+Dacia
+Skoda
+Tesla
+Volvo
+Mini
+Jeep
+Land Rover
+Jaguar
+Bugatti
+Vespa
+Harley-Davidson | Harley
+Yamaha
+Suzuki
+Kawasaki
+Ducati
+Derbi
+Montesa
+Bultaco
+Sanglas
+Simca
+Seiscientos
+# Energía, telefonía y bancos
+Repsol
+Cepsa
+Iberdrola
+Endesa
+Naturgy
+Movistar
+Telefónica
+Vodafone
+Orange
+Jazztel
+Yoigo
+Pepephone
+Lowi
+Digi
+MásMóvil
+Santander
+BBVA
+CaixaBank
+La Caixa | Caixa
+Bankia
+Sabadell
+Bankinter
+ING
+Unicaja
+Ibercaja
+Kutxabank
+Abanca
+Mapfre
+Mutua Madrileña
+Línea Directa
+Bizum
+PayPal
+Visa
+Mastercard
+# Transporte y viajes
+Iberia
+Vueling
+Air Europa
+Ryanair
+easyJet
+Renfe
+Cercanías
+Alsa
+Cabify
+Uber
+BlaBlaCar
+Glovo
+Just Eat
+Deliveroo
+Booking
+Airbnb
+Trivago
+Paradores
+Meliá
+NH
+# Comida rápida y restaurantes
+Telepizza
+Pans and Company | Pans
+Rodilla
+VIPS
+Ginos
+Foster's Hollywood | Foster's
+Burger King
+McDonald's | Mcdonalds | Burger
+KFC
+Domino's
+Pizza Hut
+Starbucks
+Taco Bell
+Five Guys
+Goiko
+Lizarran
+Tagliatella
+Muerde la Pasta
+Taco
+# Bebidas
+Mahou
+Estrella Damm | Damm
+Estrella Galicia
+Cruzcampo
+Alhambra
+San Miguel
+Amstel
+Heineken
+Voll-Damm
+Moritz
+Ámbar
+Keler
+Coronita
+Corona
+Desperados
+Guinness
+Coca-Cola | Coca
+Pepsi
+Fanta
+Kas
+Bitter Kas
+Trina
+Aquarius
+Nestea
+Sprite
+Schweppes
+Red Bull
+Monster
+La Casera | Casera
+Cacaolat
+Cola Cao
+Nesquik
+Font Vella
+Bezoya
+Lanjarón
+Solán de Cabras
+Vichy Catalán
+Don Simón
+Pascual
+Puleva
+Central Lechera Asturiana
+Kaiku
+Larios
+Beefeater
+Bacardí
+Barceló
+Brugal
+Cacique
+Jägermeister
+Baileys
+Martini
+Cinzano
+Freixenet
+Codorníu
+Osborne
+Tío Pepe
+Ponche Caballero
+Marqués de Riscal
+Vega Sicilia
+Anís del Mono
+Pacharán
+# Dulces, snacks y comida
+Nocilla
+Nutella
+Bimbo
+Panrico
+Donuts
+Phoskitos
+Bollycao
+Tigretón
+Pantera Rosa
+Chupa Chups
+Kinder
+Kinder Bueno
+Conguitos
+Lacasitos
+Lacasa
+Filipinos
+Príncipe
+Chips Ahoy
+Oreo
+Dinosaurus
+Tosta Rica
+Cuétara
+Fontaneda
+Artiach
+Gullón
+Kit Kat
+Mars
+Twix
+Snickers
+Milka
+Toblerone
+Ferrero Rocher | Ferrero
+Lindt
+Valor
+Nestlé
+Danone
+Danonino
+Actimel
+Petit Suisse
+Gallina Blanca
+Avecrem
+Starlux
+Knorr
+Calvo
+Isabel
+Albo
+Ybarra
+Carbonell
+Hojiblanca
+Campofrío
+El Pozo
+Navidul
+Revilla
+Oscar Mayer
+Casa Tarradellas | Tarradellas
+Buitoni
+Findus
+Pescanova
+La Piara
+Apis
+Orlando
+Solís
+Heinz
+Hellmann's
+Ligeresa
+Matutano
+Lay's
+Ruffles
+Doritos
+Cheetos
+Pringles
+Risi
+Gublins
+Boca Bits
+Pelotazos
+Haribo
+Fini
+Trident
+Smint
+Mentos
+Halls
+Solano
+Cheiw
+Dulciora
+Pez
+Sugus
+Palotes
+Kellogg's
+Choco Krispies
+Frosties
+Corn Flakes
+Cheerios
+Special K
+Cola Loca
+Flash
+Frigo
+Magnum
+Calippo
+Drácula
+Frigopie
+Colajet
+Mikolápiz
+Maxibon
+Cornetto
+Kalise
+# Casa, salud e higiene
+Vicks
+VapoRub
+Frenadol
+Couldina
+Gelocatil
+Nolotil
+Almax
+Bisolvon
+Durex
+Control
+Evax
+Tampax
+Ausonia
+Dodot
+Pampers
+Colgate
+Signal
+Licor del Polo
+Sensodyne
+Oral-B
+Gillette
+Nivea
+Sanex
+Dove
+Axe
+Rexona
+Old Spice
+Heno de Pravia
+Magno
+Lagarto
+Fairy
+Mistol
+Ariel
+Skip
+Dixan
+Wipp
+Colón
+Neutrex
+Estrella
+Don Limpio
+Mr Proper
+Sidol
+Pato
+Scottex
+Renova
+Albal
+Tupperware
+Thermomix
+Vorwerk
+Roomba
+Dyson
+Rowenta
+Moulinex
+Taurus
+Fagor
+Balay
+Bosch
+Siemens
+Philips
+Braun
+Cecotec
+# Tecnología, internet y medios
+Apple
+iPhone
+iPad
+iPod
+Mac
+MacBook
+AirPods
+Samsung
+Galaxy
+Xiaomi
+Huawei
+Sony
+Walkman
+PlayStation | Play
+Nintendo
+Wii
+Game Boy
+Xbox
+Sega
+Mega Drive
+Atari
+Spectrum
+Amstrad
+Commodore
+Microsoft
+Windows
+Office
+Excel
+PowerPoint
+Google
+Gmail
+YouTube
+WhatsApp
+Instagram
+TikTok
+Twitter
+Facebook
+Twitch
+Telegram
+Snapchat
+Tinder
+Spotify
+Netflix
+HBO
+Disney
+Prime Video
+Filmin
+Movistar Plus
+Atresmedia
+Mediaset
+Telecinco
+Antena
+Cuatro
+laSexta
+RTVE
+TVE
+Canal Sur
+Canal Plus
+Marca
+As
+Sport
+Mundo Deportivo
+El País
+El Mundo
+ABC
+La Razón
+El Jueves
+Pronto
+Hola
+Wikipedia
+ChatGPT
+Linux
+Android
+Messenger
+Tuenti
+Fotolog
+Messenger
+Skype
+Zoom
+Kodak
+Polaroid
+Canon
+Nikon
+GoPro
+# Juguetes y papelería
+Lego
+Playmobil
+Barbie
+Ken
+Scalextric
+Famosa
+Nancy
+Nenuco
+Chabel
+Exin Castillos
+Tente
+Cinexin
+Monopoly
+Trivial
+Pictionary
+Tamagotchi
+Furby
+Tazos
+Panini
+Hot Wheels
+Nerf
+Pin y Pon
+Mocosete
+Rubik
+Bic
+Pilot
+Staedtler
+Alpino
+Plastidecor
+Rotring
+Faber-Castell
+Pelikan
+Tipp-Ex
+Casio
+Swatch
+Rolex
+Ray-Ban
+# Moda y lujo
+Lacoste
+Levi's
+Tommy Hilfiger | Tommy
+Ralph Lauren
+Gucci
+Prada
+Chanel
+Dior
+Louis Vuitton
+Balenciaga
+Versace
+Armani
+Calvin Klein
+Hugo Boss
+Paco Rabanne
+Carolina Herrera
+Purificación García
+Agatha Ruiz de la Prada | Agatha
+Adolfo Domínguez
+Pedro del Hierro
+El Ganso
+Scalpers
+Pepe Jeans
+Bimba y Lola
+Uterqüe
+Pacha
+Ushuaïa
+Kapital
+Toro de Osborne

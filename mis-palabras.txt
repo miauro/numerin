@@ -1,0 +1,4 @@
+# Mis palabras para Numerin Palabrin
+# Una palabra por línea. Las líneas que empiezan por # se ignoran.
+# Estas palabras aparecen en la web en cualquier dispositivo (marcadas con ★).
+# Puedes generar este archivo desde la web con «Descargar mis-palabras.txt».

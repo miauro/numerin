@@ -1,0 +1,6 @@
+# Listas originales descargadas por tools/construir-diccionario.mjs
+tools/fuente/
+
+node_modules/
+.DS_Store
+Thumbs.db

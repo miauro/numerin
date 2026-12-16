@@ -1,0 +1,11 @@
+{
+  "name": "numerin-palabrin",
+  "private": true,
+  "type": "module",
+  "description": "Generador de palabras por código fonético (número → palabras).",
+  "scripts": {
+    "diccionario": "node tools/construir-diccionario.mjs",
+    "test": "node tools/pruebas.mjs",
+    "servir": "python -m http.server 8000"
+  }
+}

@@ -1,0 +1,513 @@
+# Personajes de ficción. Si no se indica forma corta, se usa la última palabra.
+# Tebeos españoles y europeos
+Mortadelo
+Filemón
+Mortadelo y Filemón
+Superlópez
+Zipi y Zape
+Zipi
+Zape
+Capitán Trueno | Trueno
+El Jabato | Jabato
+Carpanta
+Rompetechos
+Anacleto
+Pepe Gotera y Otilio | Gotera | Otilio
+Doña Urraca | Urraca
+Las hermanas Gilda |
+El botones Sacarino | Sacarino
+Mafalda
+Astérix
+Obélix
+Panorámix
+Idefix
+Tintín
+Milú
+Capitán Haddock | Haddock
+Lucky Luke
+Garfield
+Snoopy
+Charlie Brown
+# Dibujos animados clásicos
+Mickey Mouse | Mickey
+Minnie
+Pato Donald | Donald
+Goofy
+Pluto
+Tío Gilito | Gilito
+Daisy
+Bugs Bunny | Bugs
+Pato Lucas | Lucas
+Porky
+Piolín
+Silvestre
+Correcaminos
+Coyote
+Taz
+Speedy González
+Pantera Rosa
+Pájaro Loco
+Popeye
+Olivia
+Brutus
+Pitufo
+Papá Pitufo
+Pitufina
+Gargamel
+Azrael
+Pedro Picapiedra | Picapiedra
+Pablo Mármol | Mármol
+Vilma
+Betty
+Pebbles
+Bam Bam
+Scooby-Doo | Scooby
+Shaggy
+Tom
+Jerry
+Heidi
+Pedro
+Niebla
+Abuelito
+Marco
+Calimero
+David el Gnomo | David
+Willy Fog | Fog
+Rigodón
+D'Artacán | Dartacán
+Espinete
+Don Pimpón | Pimpón
+Coco
+Epi
+Blas
+Triki
+Monstruo de las Galletas |
+Rana Gustavo | Gustavo
+Peggy
+Gusiluz
+Naranjito
+Cobi
+Curro
+Petra
+La abeja Maya | Maya
+Willy
+Vicky el vikingo | Vicky
+Bananaman
+Los Fruittis | Fruittis
+Gazoo
+Barrio Sésamo |
+Pocoyó
+Pato
+Elly
+Loula
+Peppa Pig | Peppa
+George
+Caillou
+Dora la Exploradora | Dora
+Botas
+Bluey
+Bingo
+Patrulla Canina |
+Chase
+Marshall
+Teletubbies
+Tinky Winky
+Dipsy
+Laa-Laa
+Po
+Barney
+Lucho
+Lulila
+Los Lunnis | Lunnis
+# Anime y manga
+Doraemon
+Nobita
+Shizuka
+Gigante
+Suneo
+Shin Chan | Shinchan
+Misae
+Hiroshi
+Son Goku | Goku
+Vegeta
+Krilin
+Piccolo
+Freezer
+Bulma
+Gohan
+Trunks
+Célula
+Majin Boo | Boo
+Mutenroshi | Maestro Roshi
+Mazinger Z | Mazinger
+Koji Kabuto | Kabuto
+Oliver Atom | Oliver
+Benji Price | Benji
+Mark Lenders | Lenders
+Naruto
+Sasuke
+Kakashi
+Luffy
+Zoro
+Pikachu
+Ash Ketchum | Ash
+Misty
+Brock
+Charmander
+Bulbasaur
+Squirtle
+Mewtwo
+Jigglypuff
+Snorlax
+Meowth
+Psyduck
+Gengar
+Eevee
+Sailor Moon
+Detective Conan | Conan
+Arale
+Doctor Slump |
+Ranma
+Seiya
+Caballeros del Zodiaco |
+Chicho Terremoto | Chicho
+Candy Candy | Candy
+Marco
+Tsubasa
+Totoro
+Chihiro
+Astroboy
+Hello Kitty | Kitty
+# Videojuegos
+Super Mario | Mario
+Luigi
+Princesa Peach | Peach
+Bowser
+Yoshi
+Donkey Kong
+Wario
+Toad
+Link
+Zelda
+Ganondorf | Ganon
+Sonic
+Tails
+Knuckles
+Robotnik
+Pac-Man | Comecocos
+Kirby
+Samus
+Lara Croft
+Kratos
+Master Chief
+Crash Bandicoot | Crash
+Spyro
+Rayman
+Creeper
+Steve
+Solid Snake | Snake
+Ryu
+Ken
+Chun-Li
+Sub-Zero
+Scorpion
+Cloud
+Sephiroth
+Geralt
+Ezio
+Mario Bros |
+# Series y dibujos para adultos
+Homer Simpson | Homer
+Marge
+Bart
+Lisa
+Maggie
+Abuelo Simpson |
+Ned Flanders | Flanders
+Moe
+Barney Gómez | Barney
+Señor Burns | Burns
+Smithers
+Krusty
+Milhouse
+Apu
+Ralph Wiggum | Ralph
+Jefe Wiggum | Wiggum
+Rasca y Pica |
+Peter Griffin | Griffin
+Stewie
+Brian
+Cartman
+Kenny
+Stan
+Kyle
+Bob Esponja | Esponja
+Patricio
+Calamardo
+Don Cangrejo | Cangrejo
+Plankton
+Arenita
+Rick
+Morty
+Bender
+Fry
+Leela
+Zoidberg
+BoJack
+# Cine
+Darth Vader | Vader
+Luke Skywalker | Skywalker
+Leia
+Han Solo
+Chewbacca | Chewie
+Yoda
+Obi-Wan Kenobi | Obi-Wan | Kenobi
+Jabba
+Palpatine
+Anakin
+Kylo Ren
+Grogu
+Baby Yoda |
+Mandaloriano
+Boba Fett
+Stormtrooper
+Harry Potter | Potter
+Hermione
+Ron Weasley | Weasley
+Dumbledore
+Voldemort
+Snape
+Hagrid
+Dobby
+Draco Malfoy | Malfoy
+Frodo
+Gandalf
+Gollum
+Sauron
+Aragorn
+Legolas
+Gimli
+Bilbo
+Sam Gamyi | Sam
+Batman
+Robin
+Joker
+Superman
+Lois Lane
+Wonder Woman
+Flash
+Aquaman
+Catwoman
+Harley Quinn
+Spider-Man | Spiderman
+Hulk
+Iron Man | Ironman
+Thor
+Loki
+Capitán América |
+Viuda Negra |
+Thanos
+Lobezno
+Magneto
+Deadpool
+Daredevil
+Groot
+Venom
+Doctor Strange |
+Pantera Negra |
+Rocky Balboa | Rocky
+Rambo
+Terminator
+Indiana Jones | Indy
+James Bond | Bond
+Jack Sparrow | Sparrow
+Forrest Gump | Forrest
+Shrek
+Asno
+Fiona
+Gato con Botas |
+Nemo
+Dory
+Woody
+Buzz Lightyear | Buzz
+Rayo McQueen | McQueen
+Wall-E
+Elsa
+Olaf
+Simba
+Mufasa
+Scar
+Timón
+Pumba
+Aladdín
+Genio
+Jasmín
+Sirenita
+Ariel
+Cenicienta
+Blancanieves
+Bella
+Bestia
+Mulán
+Pocahontas
+Rapunzel
+Pinocho
+Pepito Grillo |
+Peter Pan
+Campanilla
+Capitán Garfio | Garfio
+Dumbo
+Bambi
+Tarzán
+Winnie the Pooh | Winnie
+Tigger
+Stitch
+Minion
+Minions
+Gru
+Willy Wonka | Wonka
+Mary Poppins | Poppins
+Gizmo
+Gremlin
+ET
+Chucky
+Freddy Krueger | Freddy
+Jason
+Pennywise
+Hannibal Lecter | Hannibal
+Drácula
+Frankenstein
+Hombre Lobo |
+Momia
+Godzilla
+King Kong
+Alien
+Depredador
+RoboCop
+Neo
+Morfeo
+Trinity
+Gollum
+Torrente
+Chanquete
+Paquita Salas | Paquita
+# Series
+Juan Cuesta | Cuesta
+Emilio Delgado | Emilio
+Mariano Delgado | Mariano
+Belén
+Vicenta
+Marisa
+Concha
+Mauri
+Fernando Navarro |
+Antonio Recio | Recio
+Amador Rivas | Amador
+Enrique Pastor |
+Coque
+Berta
+Fermín Trujillo | Fermín
+Maite Figueroa | Maite
+Doña Fina |
+Diego Serrano | Serrano
+Lucía Gómez |
+Fiti
+Santiago Serrano |
+Guille
+Teté
+Antonio Alcántara | Alcántara
+Merche
+Carlitos
+Herminia
+El Profesor | Profesor
+Tokio
+Berlín
+Nairobi
+Río
+Denver
+Moscú
+Lisboa
+Walter White | Heisenberg
+Jesse Pinkman | Pinkman
+Saul Goodman | Saul
+Tony Soprano |
+Jon Nieve |
+Daenerys
+Tyrion
+Arya
+Cersei
+Hodor
+Eleven
+Once
+Dexter
+House
+Sheldon Cooper | Sheldon
+Joey
+Chandler
+Ross
+Rachel
+Monica
+Phoebe
+Barney Stinson | Stinson
+Michael Scott |
+MacGyver
+KITT
+ALF
+Fonzie
+Urkel
+Mr Bean |
+Chavo
+Quico
+Don Ramón | Ramón
+Chapulín Colorado | Chapulín
+# Literatura, leyendas y tradición
+Sherlock Holmes | Holmes
+Watson
+Poirot
+Don Quijote | Quijote
+Sancho Panza | Sancho
+Dulcinea
+Rocinante
+Lazarillo
+Celestina
+Don Juan Tenorio | Tenorio
+Robin Hood
+Rey Arturo | Arturo
+Merlín
+Caperucita
+Lobo Feroz |
+Ratoncito Pérez |
+Papá Noel |
+Reyes Magos |
+Melchor
+Gaspar
+Baltasar
+Olentzero
+Caganer
+Tió
+Cupido
+Hércules
+Zeus
+Medusa
+Ulises
+Aquiles
+Drácula
+Moby Dick |
+Gulliver
+Robinson Crusoe | Robinson
+Tom Sawyer | Sawyer
+Huckleberry Finn | Huck
+Pippi Calzaslargas | Pippi
+Alicia
+Conejo Blanco |
+Sombrerero Loco |
+Principito
+Platero
+Coco
+Hombre del Saco |
+Sacamantecas
+Santa Compaña |
+Cuco
+Chupacabras
+Bigfoot
+Yeti

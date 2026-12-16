@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Numerin Palabrin</title>
+  <meta name="description" content="Generador de palabras por código fonético: convierte números en palabras para memorizarlos.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23111'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='28' font-weight='700' fill='%23fdf0c8' text-anchor='middle'%3E1a%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400;500;600;700;800&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <header class="cabecera">
+    <div class="contenedor">
+      <h1>Numerin Palabrin</h1>
+      <p class="lema">Convierte números en palabras con tu código fonético</p>
+    </div>
+  </header>
+
+  <main class="contenedor">
+    <form id="form-buscar" class="buscador" autocomplete="off">
+      <label for="entrada-numero" class="sr-only">Número</label>
+      <input id="entrada-numero" type="text" inputmode="numeric" placeholder="Escribe un número, p. ej. 314 o 1492 2016"
+             aria-describedby="ayuda-buscar" spellcheck="false">
+      <button type="submit" class="boton primario">Buscar</button>
+    </form>
+    <p id="ayuda-buscar" class="ayuda">
+      Puedes buscar varios números a la vez separándolos con espacios, comas, puntos o guiones.
+    </p>
+    <div class="opciones">
+      <label class="interruptor">
+        <input type="checkbox" id="opt-conjugadas" checked>
+        <span>Ocultar formas verbales conjugadas</span>
+      </label>
+      <span id="estado" class="estado" role="status"></span>
+    </div>
+    <div class="filtros" role="group" aria-label="Categorías a mostrar">
+      <span class="filtros-titulo">Mostrar:</span>
+      <span id="filtros-cat" class="filtros-lista"></span>
+    </div>
+
+    <div id="resultados" class="resultados" aria-live="polite"></div>
+
+    <section class="panel panel-mias" id="panel-mis-palabras">
+      <h2>Mis palabras</h2>
+      <p class="ayuda">
+        Añade palabras propias (nombres, lugares, inventos…). Salen las primeras en los resultados, marcadas con ★.
+        Se guardan en este navegador. Para tenerlas en cualquier dispositivo, descárgalas y sustituye el archivo
+        <code>mis-palabras.txt</code> del repositorio.
+      </p>
+      <form id="form-mia" class="buscador" autocomplete="off">
+        <label for="entrada-mia" class="sr-only">Nueva palabra</label>
+        <input id="entrada-mia" type="text" placeholder="Escribe una palabra y verás su número" spellcheck="false">
+        <button type="submit" class="boton primario">Añadir</button>
+      </form>
+      <div id="vista-mia" class="desglose-vivo" aria-live="polite"></div>
+      <div class="acciones">
+        <button type="button" class="boton" id="btn-descargar">Descargar mis-palabras.txt</button>
+        <button type="button" class="boton" id="btn-copiar-lista">Copiar lista</button>
+        <label class="boton" for="archivo-importar">Importar .txt</label>
+        <input type="file" id="archivo-importar" accept=".txt,text/plain" hidden>
+      </div>
+      <div id="lista-mias" class="lista-mias"></div>
+    </section>
+
+    <section class="panel panel-codigo">
+      <h2>El código</h2>
+      <div id="tabla-codigo" class="tabla-codigo"></div>
+      <ul class="reglas">
+        <li>Se cuenta <strong>por letra escrita</strong>: la C siempre es 4 y la G siempre 8 (<em>cena</em> = 42, <em>gente</em> = 821).</li>
+        <li>Las vocales (con o sin tilde) son relleno y no cuentan.</li>
+        <li>La <strong>h</strong> es muda. La <strong>y*</strong> vale 5 solo si va seguida de vocal (<em>yo</em>, <em>playa</em>); si no (<em>rey</em>, <em>muy</em>) no cuenta.</li>
+        <li>Una consonante doblada cuenta una sola vez: <em>acción</em> = 42, <em>innato</em> = 21.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="pie contenedor">
+    <p id="info-diccionario"></p>
+    <p>
+      Palabras: <a href="https://github.com/words/an-array-of-spanish-words" target="_blank" rel="noopener">an-array-of-spanish-words</a> (MIT).
+      Frecuencias y tildes: <a href="https://github.com/hermitdave/FrequencyWords" target="_blank" rel="noopener">FrequencyWords</a> (CC BY-SA 4.0).
+      Nombres populares: <a href="https://www.wikidata.org" target="_blank" rel="noopener">Wikidata</a> (CC0).
+    </p>
+  </footer>
+
+  <dialog id="dialogo" class="dialogo">
+    <form method="dialog" class="dialogo-cerrar"><button class="boton icono" aria-label="Cerrar">✕</button></form>
+    <div id="dialogo-cuerpo"></div>
+  </dialog>
+
+  <div id="aviso" class="aviso" role="status" hidden></div>
+
+  <noscript><p class="contenedor">Esta herramienta necesita JavaScript.</p></noscript>
+</body>
+</html>

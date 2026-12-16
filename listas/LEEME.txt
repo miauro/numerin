@@ -1,0 +1,24 @@
+LISTAS PROPIAS DE NUMERIN PALABRIN
+==================================
+
+Cada archivo .txt de esta carpeta es una categoría:
+
+  jerga.txt       Palabras coloquiales y de barrio (España)
+  tacos.txt       Tacos y vulgarismos (se pueden ocultar en la web)
+  marcas.txt      Marcas, empresas, productos
+  famosos.txt     Personas famosas
+  personajes.txt  Personajes de ficción
+  cultura.txt     Series, películas, programas, grupos, juegos, clubes, frases míticas…
+
+Formato:
+  - Una entrada por línea. Las líneas que empiezan por # se ignoran.
+  - Puede tener varias palabras: «Rafa Nadal», «Aquí no hay quien viva».
+  - Para añadir formas cortas, sepáralas con |
+        Rafael Nadal | Nadal | Rafa
+    La entrada completa y cada forma corta salen con su propio número.
+  - En famosos.txt y personajes.txt, si no pones ninguna forma corta,
+    se usa automáticamente la última palabra («Lionel Messi» → «Messi»).
+  - Evita cifras (7 Up, U2…): las cifras no cuentan en el código.
+
+Después de editar estas listas hay que regenerar el índice:
+  node tools/construir-diccionario.mjs
